@@ -1,0 +1,35 @@
+{
+  "name": "Laravel PHP 8.3",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/var/www/html",
+  "shutdownAction": "stopCompose",
+  "remoteUser": "dev",
+
+  "forwardPorts": [
+    8000,
+    8025,
+    8081,
+    5173
+  ],
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "xdebug.php-debug",
+        "onecentlin.laravel-blade",
+        "amiralizadeh9480.laravel-extra-intellisense",
+        "EditorConfig.EditorConfig",
+        "esbenp.prettier-vscode"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "files.eol": "\n",
+        "php.validate.executablePath": "/usr/local/bin/php"
+      }
+    }
+  },
+
+  "postCreateCommand": "bash -lc 'if [ -f composer.json ]; then composer install; fi; if [ -f package.json ]; then npm install; fi'"
+}
