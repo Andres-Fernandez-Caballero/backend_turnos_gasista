@@ -6,6 +6,7 @@ services:
       context: .
       dockerfile: docker/php/Dockerfile
     working_dir: /var/www/html
+    command: ["sh", "-c", "if [ ! -f vendor/autoload.php ]; then COMPOSER_ALLOW_SUPERUSER=1 composer install --no-interaction --prefer-dist || exit $?; fi; exec php-fpm -F"]
     volumes:
       - ./:/var/www/html
       - vendor_data:/var/www/html/vendor
