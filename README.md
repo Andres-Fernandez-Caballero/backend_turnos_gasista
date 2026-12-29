@@ -32,7 +32,7 @@ npm run dev -- --host 0.0.0.0
 ## Servicios
 
 - Aplicación: [http://localhost:8000](http://localhost:8000)
-- phpMyAdmin (MySQL): [http://localhost:8081](http://localhost:8081)
+- phpMyAdmin (MySQL, acceso automático de desarrollo con `root`/`root`): [http://localhost:8081](http://localhost:8081)
 - Mailpit: [http://localhost:8025](http://localhost:8025)
 
 ## Git por usuario

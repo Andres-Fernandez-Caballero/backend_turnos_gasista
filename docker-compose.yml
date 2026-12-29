@@ -51,6 +51,8 @@ services:
     environment:
       PMA_HOST: db
       PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: root
       UPLOAD_LIMIT: 64M
     ports:
       - "127.0.0.1:8081:80"
